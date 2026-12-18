@@ -1,0 +1,16 @@
+# 运行期文件（可能含窗口标题等隐私，不要提交）
+*.log
+windowtopper.config.json
+windowtopper.config
+window-topmost-prototype.config.json
+
+# 签名证书
+*.cer
+
+# 构建产物（如需提交 dist 可去掉此行）
+# dist/
+
+# OS / 编辑器
+Thumbs.db
+desktop.ini
+.vs/

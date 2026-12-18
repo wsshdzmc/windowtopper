@@ -15,8 +15,8 @@
 
 ## 下载
 
-- **直接运行**：下载 [`dist/WindowTopper.exe`](dist/WindowTopper.exe)（单文件，无需安装）
-- **压缩包**：下载 [`dist/WindowTopper-v1.0.zip`](dist/WindowTopper-v1.0.zip)（含 EXE + README）
+- **直接运行**：下载 [`WindowTopper.exe`](WindowTopper.exe)（单文件，无需安装）
+- **压缩包**：下载 [`WindowTopper-v1.0.zip`](WindowTopper-v1.0.zip)（含 EXE + README）
 
 > 要求：Windows 10 / 11（.NET Framework 4.8 与 Windows PowerShell 5.1 系统内置）
 
@@ -36,7 +36,7 @@
 .\build.ps1
 ```
 
-输出：`dist\WindowTopper.exe`
+输出：`WindowTopper.exe`
 
 ## 兼容性
 
